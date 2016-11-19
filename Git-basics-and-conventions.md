@@ -29,7 +29,7 @@ Możemy to zrobić na dwa sposoby:
 * aktualizujemy nasz lokalny _develop_ komendą **_git pull origin develop_**
 * tworzymy nowy branch za pomocą komendy: **_git checkout -b new_branch_name_**  
 UWAGA: nowy branch powinien mieć nazwę zgodną z numerem issue z listy.  
-Przykład: dla issue o numerze #4 branch powinien mieć nazwę _issue_4_
+Przykład: dla issue o numerze #4 branch powinien mieć nazwę _issue_4_.
 
 #### Z poziomu github:
 * tak jak opisano [tutaj](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/) (należy wcześniej przełączyć się na branch _develop_)
@@ -46,6 +46,8 @@ W celu zaktualizowania issue brancha na githubie używamy komendy **_git push or
 Jeżeli operacja zakończy się pomyślnie, od tej pory github będzie przechowywał issue branch z uwzględnieniem wszystkich commitów zatwierdzonych przed pushem.
 
 Jeżeli uznamy, że nasza praca nad wybranym zadaniem jest zakończona, a wysłany kod gotowy do włączenia do aplikacji, na platformie github w zakładce _Code_ wybieramy z listy dany issue branch, a następnie klikamy obok przycisk _New pull request_. Po przekierowaniu na nową stronę upewniamy się, że jako base wybrany jest _develop_ oraz czy nie występują żadne konflikty (zielona adnotacja _Able to merge_). Jeżeli tak, możemy stworzyć pull request, który po weryfikacji zostanie zatwierdzony. Wynikiem tej operacji będzie dołączenie zmian z danego issue brancha do brancha _develop_.
+
+Może zdarzyć się również sytuacja, w której między issue branchem a _develop_ wystąpią konflikty. Oznacza to, że _develop_ został zaktualizowany od czasu pobrania go na dysk, a obszary naniesionym zmian pokrywają się z naszymi. Należy wówczas zaktualizować lokalny _develop_ za pomocą komendy **_git pull origin develop_**, przełączyć się na issue branch, a następnie wykonać polecenie **_git merge develop_**. Zakończy się ono niepowodzeniem, będziemy mogli jednak prześledzić miejsca, w których występują konflikty. Po ich usunięciu wykonujemy ponownie commit, push oraz tworzymy pull request.
 
 
 
