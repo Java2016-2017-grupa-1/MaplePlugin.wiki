@@ -4,7 +4,7 @@ Strona ma na celu zapoznanie osób mających niewielkie doświadczenie z gitem z
 ##Branche
 Repozytorium posiada dwa wyróżnione branche:
 * **master** - służy do przechowywania aktualnej, działającej, zatwierdzonej wersji aplikacji.
-Dostęp do niego mają Marcin C oraz Paweł Bogdan.
+Dostęp do niego mają Marcin Chojnacki oraz Paweł Bogdan.
 
 * **develop** - jest przeznaczony dla deweloperów. Z niego należy tworzyć własne branche.
 
